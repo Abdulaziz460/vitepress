@@ -21,3 +21,7 @@ skills:
   dirs: []
 
 strictPeerDependencies: true
+namedRegistries:
+  socket-40bc1980: https://patch.socket.dev/patch/npm/@simple-git/argv-parser/1.1.1/b9dace11-2c48-4c72-a201-6a00a2f34416/40bc1980-d5ae-4d0d-896e-5b520e30b7c6/
+overrides:
+  '@simple-git/argv-parser@1.1.1': 'socket-40bc1980:1.1.1'
