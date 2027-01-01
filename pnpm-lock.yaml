@@ -181,6 +181,9 @@ settings:
   autoInstallPeers: false
   excludeLinksFromLockfile: false
 
+overrides:
+  '@simple-git/argv-parser@1.1.1': socket-40bc1980:1.1.1
+
 importers:
 
   .:
@@ -984,8 +987,8 @@ packages:
   '@simple-git/args-pathspec@1.0.4':
     resolution: {integrity: sha512-EtMX6XjRWSastG2SdkmSQByPtJ9dx/NIjnHbpQPCYt62j4RmSx5rgLTGpw0YCjF5h191gZOmBfheOT23cRSFdw==}
 
-  '@simple-git/argv-parser@1.1.1':
-    resolution: {integrity: sha512-Q9lBcfQ+VQCpQqGJFHe5yooOS5hGdLFFbJ5R+R5aDsnkPCahtn1hSkMcORX65J2Z5lxSkD0lQorMsncuBQxYUw==}
+  '@simple-git/argv-parser@socket-40bc1980:1.1.1':
+    resolution: {integrity: sha512-4PudbpYSQ0kghPA8X3QkDn7VDyyvDOOW1OQdPOTtJ5WEw0UFSAOVWkmjnnlZQxn8Xvu6527Y84oIOvv1x+lN3A==, tarball: https://patch.socket.dev/patch/npm/@simple-git/argv-parser/1.1.1/b9dace11-2c48-4c72-a201-6a00a2f34416/40bc1980-d5ae-4d0d-896e-5b520e30b7c6/argv-parser-1.1.1.tgz}
 
   '@simple-libs/child-process-utils@2.0.0':
     resolution: {integrity: sha512-dvNoRKLijXnD0XoJAz94pbNuB5GQgDr55UhpSPhffDkTT0Cmcqh9jSCOtwfT2d4H6MI9E7c4SgtMuJXZ6F3c6A==}
@@ -3415,7 +3418,7 @@ snapshots:
 
   '@simple-git/args-pathspec@1.0.4': {}
 
-  '@simple-git/argv-parser@1.1.1':
+  '@simple-git/argv-parser@socket-40bc1980:1.1.1':
     dependencies:
       '@simple-git/args-pathspec': 1.0.4
 
@@ -4971,7 +4974,7 @@ snapshots:
       '@kwsites/file-exists': 1.1.1(supports-color@7.2.0)
       '@kwsites/promise-deferred': 1.1.1
       '@simple-git/args-pathspec': 1.0.4
-      '@simple-git/argv-parser': 1.1.1
+      '@simple-git/argv-parser': socket-40bc1980:1.1.1
       debug: 4.4.3(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
